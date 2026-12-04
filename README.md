@@ -32,6 +32,10 @@ By the end of the lab, you should be able to:
 - Invoke the deployed application and inspect its response.
 - Find runtime logs and identify useful troubleshooting signals.
 
+## Companion workshop materials
+
+Use this README as the written, command-by-command reference. For easier understanding, also refer to the companion **PowerPoint workshop deck** and the **illustrated Word walkthrough** distributed with this workshop. The deck provides the visual overview of the architecture and deployment lifecycle; the Word guide provides a screenshot-led walkthrough of EC2 setup, IAM, toolkit configuration, deployment, invocation, and log verification. These materials are designed to be read alongside this README.
+
 ## 1. Concepts before the lab
 
 ### Chatbot and agent: a useful mental model
