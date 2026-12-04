@@ -36,6 +36,13 @@ By the end of the lab, you should be able to:
 
 Use this README as the written, command-by-command reference. For easier understanding, also refer to the companion **PowerPoint workshop deck** and the **illustrated Word walkthrough** distributed with this workshop. The deck provides the visual overview of the architecture and deployment lifecycle; the Word guide provides a screenshot-led walkthrough of EC2 setup, IAM, toolkit configuration, deployment, invocation, and log verification. These materials are designed to be read alongside this README.
 
+### Download the workshop files
+
+- [Gaming Edition PowerPoint deck](./Workshop%20Material/The_Jugaad_World_Amazon_Bedrock_AgentCore_Workshop_Gaming_Edition.pptx)
+- [Illustrated Word walkthrough](./Workshop%20Material/Amazon%20Bedrock%20AgentCore%20-%20Hardcoded%20Agent%20Response%20Workshop.docx)
+
+Both files are stored in the `Workshop Material/` folder.
+
 ## 1. Concepts before the lab
 
 ### Chatbot and agent: a useful mental model
